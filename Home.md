@@ -1,5 +1,7 @@
 Welcome to the debian-livecd wiki!
 
+Braindump
+
 Create customize livecd  based on Debian 12 or latest SystemRescueCD-Arch Linux. (livecd is an example as essentially the same iso can be used for USB boot)
 
 Bootup from USB/CD/mounted_iso.
